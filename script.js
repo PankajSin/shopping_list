@@ -21,7 +21,7 @@ const formSubmit = (event) => {
              ul.appendChild(li);
              item.value = "";
              console.log(item);
-             
+            
 
 };
 
